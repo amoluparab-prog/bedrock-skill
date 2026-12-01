@@ -2,7 +2,7 @@
 
 Bedrock 0.1.0 was built and checked on 21 November 2026 using a staged process: test prompts written with pass criteria before any run, runs by fresh sessions that had not seen the drafting, and an independent review. This file records what happened, including what went wrong and what is still unproven.
 
-Every run was done by a fresh session that had not seen the drafting. Each was given a list of five installed skill descriptions (a Word-document skill, a company-specific thought-partner skill, bedrock, a research skill, a skill-building skill), one user message, and was told to choose from the descriptions before opening any skill folder, write its first reply, and log anything unclear. Only the bedrock folder was on disk. The sessions were told to treat the user as a stranger.
+Every run was done by a fresh session that had not seen the drafting. Each was given a list of five installed skill descriptions (a Word-document skill, a business thought-partner skill, bedrock, a research skill, a skill-building skill), one user message, and was told to choose from the descriptions before opening any skill folder, write its first reply, and log anything unclear. Only the bedrock folder was on disk. The sessions were told to treat the user as a stranger.
 
 ## Prompts and pass criteria (written before any run)
 
