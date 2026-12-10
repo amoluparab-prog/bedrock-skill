@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 (later)
+
+paper-path moved to the life-skills repository, which is now its only home: https://github.com/amoluparab-prog/life-skills/tree/main/skills/paper-path. The README links to it.
+
 ## paper-path 0.2.0 — 2026-12-10
 
 New skill, `paper-path/`. It runs a student's research project from an idea to a submitted paper they can defend.
