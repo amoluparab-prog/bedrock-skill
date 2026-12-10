@@ -1,5 +1,15 @@
 # Changelog
 
+## paper-path 0.2.0 — 2026-12-10
+
+New skill, `paper-path/`. It runs a student's research project from an idea to a submitted paper they can defend.
+- Six gates: data and services usable, novelty with a pivot loop, kill number, permission/ethics/cost, critical review, numbers from logs.
+- References carry two tags, one for "exists" and one for "read".
+- The agent stays out of human measurement and gold labels.
+- A first-session intake and checklist.
+- A project-log template in `references/`.
+- Built from three simulated projects and one live first-session test; see `paper-path/TESTING.md`.
+
 ## 0.1.0 — 2026-11-21
 
 First release.

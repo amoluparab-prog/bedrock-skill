@@ -45,6 +45,22 @@ Install steps were checked against [Create custom skills](https://claude.com/doc
 
 Bedrock agrees a three-year lease is worth slowing down for, notes that "everyone tells me" is so far other people's belief and not something checked, and asks one question: if the classroom did its job perfectly, what would be different in your business a year from now? From there it works through your assumptions, what you actually know, and what else would get you the same outcome, and ends with a cheap test you can run before signing anything.
 
+## Also here: paper-path
+
+`paper-path/` is a second skill, version 0.2.0. It picks up where Bedrock often ends: a student has decided to publish a research paper and now has a plan to carry out. It runs that plan over many sessions, and works without a Bedrock session too. Claude searches, checks and drafts. The student owns the question, the data, the judgement and the writing, and sends, submits and pays for everything.
+
+It is built around checks that decide whether a project survives:
+- the data can still be used;
+- the question is new, with a loop for finding a narrower angle when it is not;
+- the one fact the design cannot survive without, settled early;
+- licence, ethics and fees, settled at proposal time;
+- a critical review before anything runs;
+- every number traces to a logged run.
+
+A project log carries the state between sessions. It is not for writing coursework, theses or results for anyone.
+
+Install it the same way as Bedrock, using the `paper-path` folder; it includes a `references/` folder. How it was tested, and what has not been tested yet, is in [paper-path/TESTING.md](paper-path/TESTING.md).
+
 ## How this skill was tested
 
 The test prompts, the results of every round, three full simulated conversations, the independent review scores and the known limits are in [TESTING.md](TESTING.md).
