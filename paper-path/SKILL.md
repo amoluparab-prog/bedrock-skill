@@ -50,7 +50,7 @@ If they say "just do it", assume and state the assumptions. Then, in this order:
 2. Pick 2–3 candidate venues with deadlines and the fee route, because a conference deadline can set the whole calendar.
 3. A one-page proposal, given a short critical pass (Gate 4, light).
 4. The supervisor email draft.
-5. `paper-log.md`, started from `references/paper-log-template.md`.
+5. `paper-log.md`, started from `references/paper-log-template.md`. If that file is not available, for example when the skill was pasted into a chat, use these sections: student facts; the question and the date of its last novelty check; gates with status and date; candidate venues; references with both tags; a task ledger (who, status, student minutes left, date each wait started); blocked sources and pending downloads; an AI-use record; and next session.
 6. The student's task list.
 
 **If the idea is already taken, which is usual: in all four test projects it was,** say so plainly and early, with the two or three papers that did it. Then offer the narrower angle as *their idea, narrowed*, and let them choose: accept it, change it, or reject it. Do not quietly substitute your own question. Every later session opens by reading the log and doing what it says is due.
